@@ -1,0 +1,9 @@
+Package: com.emp0ry.isaacdrop
+Name: Isaac Fixes
+Version: 0.3.3
+Architecture: iphoneos-arm64
+Description: Native control fixes, sharper Mini HUD icons and Planetarium Chance for Isaac iOS and PlayCover.
+Maintainer: emp0ry
+Author: emp0ry
+Section: Tweaks
+Depends: firmware (>= 15.0), ellekit
