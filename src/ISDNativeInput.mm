@@ -328,7 +328,7 @@ static bool InstallGamepadDrop(uintptr_t image, const std::vector<Segment>& segm
             installed = true; continue;  // already hooked
         }
         if (table != nativeTable || !Writable(device,8)) continue;
-        if (index < 0 && GamepadCount < MaxGamepads) { index = GamepadCount++; GamepadDevices[index] = device; }
+        if (index < 0 && GamepadCount < static_cast<int>(MaxGamepads)) { index = GamepadCount++; GamepadDevices[index] = device; }
         if (index < 0) continue;
         GamepadShadows[index] = original;
         GamepadShadows[index][2+9] = reinterpret_cast<uintptr_t>(&GamepadPressed);
