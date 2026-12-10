@@ -1,0 +1,10 @@
+build/
+dist/
+packages/
+package/stage/
+.DS_Store
+__pycache__/
+*.pyc
+*.ipa
+*.log
+tests/
